@@ -1,0 +1,13 @@
+{
+  "quantidade": 8,
+  "respostas": {
+    "1": "Olá, bom dia!",
+    "4": "Até mais!",
+    "7": "Meu voo está atrasado.",
+    "10": "A que horas é o café da manhã?",
+    "13": "Uma mesa para dois, por favor.",
+    "16": "A conta, por favor.",
+    "19": "Preciso de um táxi.",
+    "22": "Chame uma ambulância!"
+  }
+}
